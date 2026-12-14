@@ -115,7 +115,10 @@ export default function CardItem({ card, viewMode, updating, onToggleGot }: Card
         </div>
         {card.collecting && !card.got && <div className="mt-3 flex gap-2">
           <a href={marketplaceSearchUrl(card, "vinted")} target="_blank" rel="noopener noreferrer" className="flex flex-1 items-center justify-center gap-1 rounded-lg bg-sky-500/15 px-2 py-2 text-[11px] font-bold text-sky-200 hover:bg-sky-500/25"><Search size={12}/> Vinted</a>
-          <a href={marketplaceSearchUrl(card, "ebay")} target="_blank" rel="noopener noreferrer" className="flex flex-1 items-center justify-center rounded-lg bg-white/5 px-2 py-2 text-[11px] font-bold text-blue-100/80 hover:bg-white/10">eBay</a>
+          <a href={marketplaceSearchUrl(card, "ebay-uk")} target="_blank" rel="noopener noreferrer" className="flex flex-1 items-center justify-center rounded-lg bg-white/5 px-2 py-2 text-[11px] font-bold text-blue-100/80 hover:bg-white/10">eBay UK</a>
+          <a href={marketplaceSearchUrl(card, "ebay-us")} target="_blank" rel="noopener noreferrer" className="flex flex-1 items-center justify-center rounded-lg bg-white/5 px-2 py-2 text-[11px] font-bold text-blue-100/80 hover:bg-white/10">eBay.com</a>
+          <a href={marketplaceSearchUrl(card, "cardhobby")} target="_blank" rel="noopener noreferrer" className="flex flex-1 items-center justify-center rounded-lg bg-white/5 px-2 py-2 text-[11px] font-bold text-blue-100/80 hover:bg-white/10">CardHobby</a>
+          <a href={marketplaceSearchUrl(card, "comc")} target="_blank" rel="noopener noreferrer" className="flex flex-1 items-center justify-center rounded-lg bg-white/5 px-2 py-2 text-[11px] font-bold text-blue-100/80 hover:bg-white/10">COMC</a>
         </div>}
       </div>
     </div>
