@@ -6,7 +6,7 @@ export function cardSearchQuery(card: Card): string {
   return [card.year, card.cardSet, card.playerName, card.cardNo, card.variant, card.cardDescription]
     .filter(Boolean)
     .join(" ")
-    .replace(/\\s+/g, " ")
+    .replace(/\s+/g, " ")
     .trim();
 }
 
