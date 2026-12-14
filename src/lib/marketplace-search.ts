@@ -1,18 +1,21 @@
 import type { Card } from "@/types";
 
-export type Marketplace = "vinted" | "ebay" | "cardmarket";
+export type Marketplace = "vinted" | "ebay-uk" | "ebay-us" | "cardhobby" | "comc";
 
 export function cardSearchQuery(card: Card): string {
   return [card.year, card.cardSet, card.playerName, card.cardNo, card.variant, card.cardDescription]
     .filter(Boolean)
     .join(" ")
-    .replace(/\s+/g, " ")
+    .replace(/\\s+/g, " ")
     .trim();
 }
 
 export function marketplaceSearchUrl(card: Card, marketplace: Marketplace): string {
   const query = cardSearchQuery(card);
-  if (marketplace === "vinted") return `https://www.vinted.co.uk/catalog?search_text=${encodeURIComponent(query)}`;
-  if (marketplace === "ebay") return `https://www.ebay.co.uk/sch/i.html?_nkw=${encodeURIComponent(query)}`;
-  return `https://www.cardmarket.com/en/Other/Products/Search?searchString=${encodeURIComponent(query)}`;
+  const encoded = encodeURIComponent(query);
+  if (marketplace === "vinted") return `https://www.vinted.co.uk/catalog?search_text=${encoded}`;
+  if (marketplace === "ebay-uk") return `https://www.ebay.co.uk/sch/i.html?_nkw=${encoded}`;
+  if (marketplace === "ebay-us") return `https://www.ebay.com/sch/i.html?_nkw=${encoded}`;
+  if (marketplace === "cardhobby") return `https://www.cardhobby.com/search?keyword=${encoded}`;
+  return `https://www.comc.com/Cards/Soccer,=${encoded}`;
 }
