@@ -62,8 +62,11 @@ export default function MissingCardsPage() {
                 </div>
                 <div className="flex shrink-0 gap-2">
                   <a href={marketplaceSearchUrl(card, "vinted")} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-sky-500/20 px-3 py-2 text-xs font-bold text-sky-200 hover:bg-sky-500/30">Vinted</a>
-                  <a href={marketplaceSearchUrl(card, "ebay")} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-2 text-xs font-bold text-white hover:bg-white/15">eBay</a>
-                  <a href={marketplaceSearchUrl(card, "cardmarket")} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-2 text-xs font-bold text-white hover:bg-white/15">Cardmarket</a>
+                  <a href={marketplaceSearchUrl(card, "ebay-uk")} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-2 text-xs font-bold text-white hover:bg-white/15">eBay UK</a>
+                  <a href={marketplaceSearchUrl(card, "ebay-us")} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-2 text-xs font-bold text-white hover:bg-white/15">eBay.com</a>
+                  <a href={marketplaceSearchUrl(card, "cardhobby")} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-2 text-xs font-bold text-white hover:bg-white/15">CardHobby</a>
+                  <a href={marketplaceSearchUrl(card, "comc")} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-2 text-xs font-bold text-white hover:bg-white/15">COMC</a>
+                  <a href={marketplaceSearchUrl(card, "cardmarket")} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-2 text-xs font-bold text-white hover:bg-white/15">eBay.com</a>
                 </div>
               </article>
             ))}
