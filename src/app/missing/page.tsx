@@ -33,7 +33,7 @@ export default function MissingCardsPage() {
         <header className="mt-6 mb-8">
           <p className="text-xs font-black uppercase tracking-[.3em] text-sky-300">Marketplace finder</p>
           <h1 className="mt-2 text-3xl font-black uppercase italic sm:text-5xl">Missing cards</h1>
-          <p className="mt-3 max-w-2xl text-sm text-blue-100/70">Search your outstanding cards on Vinted, eBay and Cardmarket. These links open marketplace searches; listings and prices are checked on the marketplace itself.</p>
+          <p className="mt-3 max-w-2xl text-sm text-blue-100/70">Search your outstanding cards across Vinted, eBay UK, eBay.com, CardHobby and COMC. These links open searches; check each marketplace for current availability and prices.</p>
         </header>
         <div className="mb-5 flex flex-wrap items-center gap-3">
           <span className="rounded-xl border border-amber-400/20 bg-amber-400/10 px-4 py-3 text-sm font-bold text-amber-200">{loading ? "Loading…" : filtered.length + " cards to find"}</span>
@@ -66,7 +66,6 @@ export default function MissingCardsPage() {
                   <a href={marketplaceSearchUrl(card, "ebay-us")} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-2 text-xs font-bold text-white hover:bg-white/15">eBay.com</a>
                   <a href={marketplaceSearchUrl(card, "cardhobby")} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-2 text-xs font-bold text-white hover:bg-white/15">CardHobby</a>
                   <a href={marketplaceSearchUrl(card, "comc")} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-2 text-xs font-bold text-white hover:bg-white/15">COMC</a>
-                  <a href={marketplaceSearchUrl(card, "cardmarket")} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-white/10 px-3 py-2 text-xs font-bold text-white hover:bg-white/15">eBay.com</a>
                 </div>
               </article>
             ))}
