@@ -62,6 +62,7 @@ export default function HomeDashboard() {
           <Link href="/" className="shrink-0 rounded-xl bg-sky-500 px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-sky-500/20">Home</Link>
           <Link href="/everton" className="shrink-0 rounded-xl px-5 py-2.5 text-sm font-semibold text-blue-100 hover:bg-white/10">Collections</Link>
           <Link href="/orders" className="flex shrink-0 items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold text-blue-100 hover:bg-white/10"><ShoppingCart size={16}/> Orders</Link>
+          <Link href="/missing" className="shrink-0 rounded-xl px-5 py-2.5 text-sm font-semibold text-blue-100 hover:bg-white/10">Find missing</Link>
         </div>
       </nav>
 
