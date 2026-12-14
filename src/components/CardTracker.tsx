@@ -31,6 +31,7 @@ const navigation = [
   { label: "Topps Now", href: "/topps-now", sheet: "topps-now" },
   { label: "Extras", href: "/extra-collections", sheet: "extra-collections" },
   { label: "Orders", href: "/orders" },
+  { label: "Find missing", href: "/missing" },
 ];
 
 export default function CardTracker({ initialSheet = "all" }: { initialSheet?: TrackerSheet }) {
