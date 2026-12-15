@@ -1,6 +1,7 @@
 "use client";
 
-import { Check, Loader2, ImageIcon } from "lucide-react";
+import { Check, Loader2, ImageIcon, Search } from "lucide-react";
+import { marketplaceSearchUrl } from "@/lib/marketplace-search";
 import type { Card, ViewMode } from "../types";
 import { useState } from "react";
 
@@ -60,6 +61,7 @@ export default function CardItem({ card, viewMode, updating, onToggleGot }: Card
           </div>
         </div>
         {card.collecting && <span className="hidden sm:inline-block text-[10px] font-semibold px-2 py-0.5 rounded-full bg-sky-400/15 text-sky-200">Collecting</span>}
+        {card.collecting && !card.got && <a href={marketplaceSearchUrl(card, "vinted")} target="_blank" rel="noopener noreferrer" className="shrink-0 rounded-lg bg-sky-500/15 px-3 py-2 text-xs font-bold text-sky-200 hover:bg-sky-500/25">Find</a>}
         <button
           onClick={() => onToggleGot(card, !card.got)}
           disabled={updating}
@@ -111,6 +113,13 @@ export default function CardItem({ card, viewMode, updating, onToggleGot }: Card
             {updating ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Check className="h-3.5 w-3.5" />}
           </button>
         </div>
+        {card.collecting && !card.got && <div className="mt-3 flex gap-2">
+          <a href={marketplaceSearchUrl(card, "vinted")} target="_blank" rel="noopener noreferrer" className="flex flex-1 items-center justify-center gap-1 rounded-lg bg-sky-500/15 px-2 py-2 text-[11px] font-bold text-sky-200 hover:bg-sky-500/25"><Search size={12}/> Vinted</a>
+          <a href={marketplaceSearchUrl(card, "ebay-uk")} target="_blank" rel="noopener noreferrer" className="flex flex-1 items-center justify-center rounded-lg bg-white/5 px-2 py-2 text-[11px] font-bold text-blue-100/80 hover:bg-white/10">eBay UK</a>
+          <a href={marketplaceSearchUrl(card, "ebay-us")} target="_blank" rel="noopener noreferrer" className="flex flex-1 items-center justify-center rounded-lg bg-white/5 px-2 py-2 text-[11px] font-bold text-blue-100/80 hover:bg-white/10">eBay.com</a>
+          <a href={marketplaceSearchUrl(card, "cardhobby")} target="_blank" rel="noopener noreferrer" className="flex flex-1 items-center justify-center rounded-lg bg-white/5 px-2 py-2 text-[11px] font-bold text-blue-100/80 hover:bg-white/10">CardHobby</a>
+          <a href={marketplaceSearchUrl(card, "comc")} target="_blank" rel="noopener noreferrer" className="flex flex-1 items-center justify-center rounded-lg bg-white/5 px-2 py-2 text-[11px] font-bold text-blue-100/80 hover:bg-white/10">COMC</a>
+        </div>}
       </div>
     </div>
   );
